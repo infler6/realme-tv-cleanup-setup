@@ -1,0 +1,11 @@
+# Private TV data and local build/download artifacts
+TV-Backup-*/
+backups/
+*.apk
+*.zip
+*.log
+*.key
+adbkey
+adbkey.pub
+.env
+local.properties
